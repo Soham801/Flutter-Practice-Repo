@@ -10,5 +10,5 @@ void main() {
   var name = stdin.readLineSync();
   print("Welcome $name, I hope you study well");
 
-
+  
 }
